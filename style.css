@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.min-vh-100 {
+    min-height: 100vh;
+}
+
+
+.display-flex {
+    display: flex;
+}
+
+.item-center {
+    align-items: center;}
+
+.heading {
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 52px;
+    letter-spacing: -0.4px;
+    color: #1E0E62;
+    padding-bottom: 41px;
+}
+
+.container {
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-left: -12px;
+    margin-right: -12px;
+}
+
+.col-12 {
+    width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;}
+
+.card {
+    display: flex;
+    align-items: center;
+    margin-bottom:
+}
+
+.paragraph {width: 770px;
+    height: 304px;
+    color: #1E0E62;
+    font-family: "Inconsolata";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    background: #EBEAED;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.button {
+    width: 80px;
+    height: 40px;
+    border-radius: 100px;
+    background-color: white;
+    border: 2px solid #EBEAED;
+    color: #1E0E62;
+}
+
+.copy {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.card2 {
+    width: 200;
+    height: 146;
+    opacity: 1;
+    top: 203.2px;
+    left: 1039px;
+    padding-left: 55px;
+
+}
+
+
+
+.heading2 {
+    display: flex;
+    justify-content:
+}
+
+.p {
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #1E0E62;
+}
+
+.p2 {
+    font-family: DM Sans;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: #15143966;
+    padding-top: 16px;
+
+}
+
+.icon {
+    padding-right: 18px;
+}
+@media (min-width:992px) {
+   .col-lg-3{
+    width: 25%;
+    padding-left: 12px;
+    padding-right: 12px;
+   }
+     .col-lg-9 {
+        width: 75%;
+        padding-left: 12px;
+        padding-right: 12px;
+
+    } 
+}
